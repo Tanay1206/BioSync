@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>BioSync</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="logo">BioSync</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="menuBtn" class="menu-btn">
+               ☰  
+            </button>
+
+            <button id="themeBtn" class="btn">
+              🌙  
+            </button>
+
+            <button class="btn">Get Started</button>
+        </nav>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <h1>
+                    Transforming Biotechnology Through Smart Data
+                </h1>
+
+                <p>
+                    BioSync helps researchers and healthcare proffesionals visualize biological data, monitor experiments, and accelerate scientific discoveries.
+                </p>
+                <div class="hero-buttons">
+                    <button class="primary-btn" id="exploreBtn">Explore Platform</button>
+                    <button class="secondary-btn" id="learnMoreBtn">Learn More</button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img 
+                src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?q=80&w=1200&auto=format&fit=crop"
+                    alt="Biotechnology"
+                />
+            </div>
+            
+        </section>
+
+        <section class="features hidden" id="features">
+
+            <h2>Platform Features</h2>
+
+            <div class="feature-container">
+
+                <div class="feature-card">
+                    <h3>Gene Analytics</h3>
+                    <p>
+                        Analyze genomic and molecular datasets with interactive visualizations and AI-driven insights.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Cloud Integration</h3>
+                    <p>
+                        Securely manage and access biological research data from anywhere in the world.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Real-Time Monitoring</h3>
+                    <p>
+                        Monitor laboratory experiments and biomedical signals with live dashboards and smart alerts.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about hidden" id="about">
+
+            <div class="about-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1579165466741-7f35e4755660?q=80&w=1200&auto=format&fit=crop"
+                alt="laboratory"
+                />
+            </div>
+
+            <div class="about-content">
+
+                <h2>About BioSync</h2>
+
+                <p>
+                    BioSync is a next-generation biotechnology platform designed to simplify biological data analysis and laboratory management through intelligent digital tools.
+                </p>
+
+                <p>
+                    Our mission is to empower researchers, clinicians, and biotech innovators with powerful visualization, cloud integration, and AI-assisted workflows.
+                </p>
+            </div>
+        </section>
+
+        <section class="stats hidden" id="stats">
+
+            <h2>BioSync Impact</h2>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h3 id="samples">0</h3>
+                    <p>Samples Analyzed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="labs">0</h3>
+                    <p>Research Labs</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="accuracy">0</h3>
+                    <p>Data Accuracy</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="contact" id="contact">
+
+            <h2>Contact Us</h2>
+
+            <form class="contact-form" id="contactForm">
+
+                <input
+                type="text"
+                id="name"
+                placeholder="Your Name">
+
+                <input
+                type="email"
+                id="email"
+                placeholder="Your Email">
+
+                <textarea
+                id="message"
+                rows="5"
+                placeholder="Your Message"
+                ></textarea>
+
+                <button
+                    type="submit"
+                    class="primary-btn"
+                    id="submitBtn"
+                >
+                    Send Message
+                </button>
+
+            </form>
+
+            <p id="successMessage"></p>
+
+        </section>
+
+        <footer class="footer">
+
+            <div class="footer-content">
+
+                <div>
+                    <h3>BioSync</h3>
+                    <p>
+                        Empowering biotechnology with smart digital solutions.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+
+
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                        
+                    <h4>Contact</h4>
+
+                    <p>Email: biosync@gmail.com</p>
+                    <p>Location: India</p>
+                </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 BioSync. All rights reserved.
+    </p>
+    </footer>
+
+    <button id="topBtn">
+        ↑
+    </button>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
